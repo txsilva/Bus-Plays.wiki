@@ -1,0 +1,1 @@
+Seja bem vindo a wiki da Stret Brasil.
