@@ -1,1 +1,1 @@
-Seja bem vindo a wiki da Stret Brasil.
+Seja bem vindo a wiki da Bus Plays.
